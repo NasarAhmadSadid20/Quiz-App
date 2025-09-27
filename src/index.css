@@ -1,0 +1,11 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+font-family: Century Gothic;
+background: linear-gradient(rgb(240, 54, 54), rgb(70, 70, 228));
+
+}

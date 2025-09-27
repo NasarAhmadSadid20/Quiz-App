@@ -1,0 +1,42 @@
+export const Data = [
+  {
+    question: "Which device is required for the internet connection?",
+    option1: "Modem",
+    option2: "Router",
+    option3: "LAN cable",
+    option4: "Pen Device",
+    ans: 2,
+  },
+  {
+    question: "Which continent has the highest nu,ber of contries? ",
+    option1: "Asia",
+    option2: "Eruope",
+    option3: "North America",
+    option4: "Africa",
+    ans: 1,
+  },
+  {
+    question: "Compter has ...... part",
+    option1: "Two",
+    option2: "One",
+    option3: "Three",
+    option4: "Nothing",
+    ans: 3,
+  },
+  {
+    question: "what is your Phone number?",
+    option1: "0728691109",
+    option2: "0798691509",
+    option3: "0729692309",
+    option4: "0708699109",
+    ans: 1,
+  },
+  {
+    question: "what is your  ID Card?",
+    option1: "D43078",
+    option2: "D43034",
+    option3: "D43036",
+    option4: "D43037",
+    ans: 4,
+  },
+];

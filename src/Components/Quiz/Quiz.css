@@ -1,0 +1,184 @@
+body{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container {
+  width: 550px;
+  margin: auto;
+  background-color: white;
+  color: #262626;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  border-radius: 10px;
+  padding: 40px 50px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+}
+
+
+.container hr {
+  height: 2px;
+  border: none;
+  background-color: #707070;
+}
+.container h2 {
+  font-size: 27px;
+  font-weight: 500;
+}
+.container ul li {
+  display: flex;
+  align-items: center;
+  height: 70px;
+  padding-left: 15px;
+  border: 1px solid #686868;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-size: 20px;
+  cursor: pointer;
+}
+.container button {
+  margin: auto;
+  width: 250px;
+  height: 65px;
+  background: linear-gradient(70deg, rgb(240, 54, 54), rgb(70, 70, 228)) ;
+  font-size: 25px;
+  color: #fff;
+  font-weight: 500;
+  border-radius: 8px;
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+.container button:hover{
+  background: linear-gradient( 70deg, rgb(186, 41, 41),rgb(51, 51, 178) );
+}
+.container .index {
+  margin: auto;
+  font-size: 18px;
+  font-family: Century Gothic;
+}
+ .container .Correct{
+  background-color: white;
+  background-color: #c9eee3;
+}
+.container .Wrong {
+  background-color: #ffebeb;
+  border-color: #ff4a4a;
+}
+
+
+/* 📱 Responsive Design */
+@media (max-width: 768px) {
+  .container {
+    width: 95%;
+    padding: 20px;
+  }
+
+  .container h2 {
+    font-size: 20px;
+    text-align: center;
+  }
+
+  .container ul li {
+    font-size: 16px;
+    height: auto;
+    padding: 12px;
+  }
+
+  .container button {
+    width: 100%;
+    font-size: 20px;
+    height: 55px;
+  }
+
+  .container .index {
+    font-size: 14px;
+    text-align: center;
+  }
+}
+
+/* 📱 Responsive Design */
+@media (max-width: 768px) {
+  body {
+    padding: 10px; /* فاصله از بغل‌های گوشی */
+  }
+
+  .container {
+    width: 100%;
+    max-width: 500px; /* همیشه یک اندازه شیک */
+    padding: 20px;
+  }
+
+  .container h2 {
+    font-size: 20px;
+    text-align: center;
+  }
+
+  .container ul li {
+    font-size: 16px;
+    min-height: 60px; /* ثابت بودن ارتفاع برای سوالات */
+    padding: 12px;
+  }
+
+  .container button {
+    width: 100%;
+    font-size: 20px;
+    height: 55px;
+  }
+
+  .container .index {
+    font-size: 14px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 10px; /* فاصله از بغل‌ها */
+  }
+
+  .container {
+    width: 100%;      
+    max-width: 500px; /* یک اندازه ثابت و شیک */
+    padding: 20px;
+    word-wrap: break-word;  /* متن بشکنه و نذاره container بزرگ بشه */
+    overflow-wrap: break-word;
+  }
+
+  .container h2 {
+    font-size: 20px;
+    text-align: center;
+  }
+
+  .container ul li {
+    font-size: 16px;
+    min-height: 60px; /* ارتفاع ثابت */
+    padding: 12px;
+  }
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  .container {
+    width: 500px;   /* عرض ثابت در تبلت */
+    max-width: 95%;
+    padding: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    width: 400px;   /* عرض ثابت در موبایل */
+    max-width: 95%;
+    padding: 15px;
+  }
+}
